@@ -1,3 +1,4 @@
+sw.js
 # qwran-zerak.kalar
 const CACHE_NAME = 'smart-quran-v1';
 const STATIC_ASSETS = [
