@@ -44,4 +44,10 @@ self.addEventListener('fetch', (event) => {
       })
     );
   }
-  if ('serviceWorker' in navigator)
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    });
+  }
+</script>
