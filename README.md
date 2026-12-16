@@ -1,0 +1,1 @@
+# qwran-zerak.kalar
