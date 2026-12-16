@@ -44,9 +44,3 @@ self.addEventListener('fetch', (event) => {
       })
     );
   }
-<script>
-    window.addEventListener('load', () => {
-      navigator.serviceWorker.register('./sw.js').catch(() => {});
-    });
-  }
-</script>
