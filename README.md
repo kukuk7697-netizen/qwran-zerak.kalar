@@ -1,4 +1,4 @@
-sw.js
+I'm sw.js
 # qwran-zerak.kalar
 const CACHE_NAME = 'smart-quran-v1';
 const STATIC_ASSETS = [
@@ -45,3 +45,10 @@ self.addEventListener('fetch', (event) => {
     );
   }
 });
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    });
+  }
+</script>
