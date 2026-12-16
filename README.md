@@ -44,5 +44,4 @@ self.addEventListener('fetch', (event) => {
       })
     );
   }
-  if ('serviceWorker' in navigator) {
-    window.}{
+  if ('serviceWorker' in navigator)
