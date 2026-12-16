@@ -49,4 +49,3 @@ self.addEventListener('fetch', (event) => {
       navigator.serviceWorker.register('./sw.js').catch(() => {});
     });
   }
-</script>
